@@ -1,0 +1,44 @@
+{
+  "version": "2.1.0",
+  "date": "2026-12-14",
+  "notes": [
+    "修复：Windows 和 Mac 的「双屏演示者模式」打不开投影窗口，Mac 上还会闪退",
+    "修复：导入别人发来的文件时，会悄悄冲掉自己校对过的经文和显示设置（现在会先问你）",
+    "修复：改日期时，自动填入读经会清掉手写的标题和信友祷词",
+    "修复：圣歌库很大时「备份圣歌库」会失败且没有提示",
+    "修复：歌曲栏位的「移除 / 上移」有时作用到别的歌上；部分 PPTX 导入报错",
+    "修复：电脑上没有 WebView2 时程序打不开也不提示（现在会说明原因）",
+    "新增：换日期自动换上当天的读经，不用再去读经库点「填入」",
+    "新增：日期下面和封面上显示「主历…　常年期第几周星期几」",
+    "新增：「通告 · 活动」——通告和海报在报告事项后自动显示，弥撒前可以轮播",
+    "新增：投影画面可自选颜色、圣像放左边或右边、行距、背景图片",
+    "新增：封面和结束页可放堂区名称、堂区标志和自己的结束语",
+    "新增：「操作界面外观」——界面大小、主题色、隐藏和排列卡片",
+    "改进：导入的歌谱扫描页自动缩小，更省空间"
+  ],
+  "page": "https://github.com/linyuhui149/missa-projector-releases/releases/latest",
+  "windows": {
+    "url": "https://cdn.jsdelivr.net/gh/linyuhui149/missa-projector-releases@main/download/MissaProjector-Setup-2.1.0.exe",
+    "size": "2.0 MB",
+    "mirrors": [
+      "https://cdn.jsdelivr.net/gh/linyuhui149/missa-projector-releases@main/download/MissaProjector-Setup-2.1.0.exe",
+      "https://gcore.jsdelivr.net/gh/linyuhui149/missa-projector-releases@main/download/MissaProjector-Setup-2.1.0.exe",
+      "https://testingcf.jsdelivr.net/gh/linyuhui149/missa-projector-releases@main/download/MissaProjector-Setup-2.1.0.exe",
+      "https://fastly.jsdelivr.net/gh/linyuhui149/missa-projector-releases@main/download/MissaProjector-Setup-2.1.0.exe",
+      "https://github.com/linyuhui149/missa-projector-releases/releases/download/v2.1.0/MissaProjector-Setup-2.1.0.exe"
+    ],
+    "file": "MissaProjector-Setup-2.1.0.exe"
+  },
+  "mac": {
+    "url": "https://cdn.jsdelivr.net/gh/linyuhui149/missa-projector-releases@main/download/MissaProjector-Mac-2.1.0.dmg",
+    "size": "3.0 MB",
+    "mirrors": [
+      "https://cdn.jsdelivr.net/gh/linyuhui149/missa-projector-releases@main/download/MissaProjector-Mac-2.1.0.dmg",
+      "https://gcore.jsdelivr.net/gh/linyuhui149/missa-projector-releases@main/download/MissaProjector-Mac-2.1.0.dmg",
+      "https://testingcf.jsdelivr.net/gh/linyuhui149/missa-projector-releases@main/download/MissaProjector-Mac-2.1.0.dmg",
+      "https://fastly.jsdelivr.net/gh/linyuhui149/missa-projector-releases@main/download/MissaProjector-Mac-2.1.0.dmg",
+      "https://github.com/linyuhui149/missa-projector-releases/releases/download/v2.1.0/MissaProjector-Mac-2.1.0.dmg"
+    ],
+    "file": "MissaProjector-Mac-2.1.0.dmg"
+  }
+}
